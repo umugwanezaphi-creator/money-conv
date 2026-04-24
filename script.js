@@ -17,4 +17,4 @@ function convert() {
 
   let converted = amount * rate;
   result.innerText = converted.toLocaleString();
-}
+}clear
